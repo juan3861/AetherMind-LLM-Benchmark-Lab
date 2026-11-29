@@ -921,3 +921,18 @@ otor-llm	est_audit_pesos_mosca_completo.py` (Certificado pelo `AetherMind_Strict
 | **`Granite-350M-Gemini3`** `F16` | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ✅ **RLM** 🎯 | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | **`0 ➔ 1/10`** |
 | **`Granite-350M-Gemini3`** `Q8_0` | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ✅ **Base** | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | **`1 ➔ 1/10`** |
 | **`Granite-350M-Gemini3`** `Q6_K` | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ✅ **RLM** 🎯 | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | **`0 ➔ 1/10`** |
+
+---
+
+## 🏆 21. ARENA WORLD-BEATER v4 / v4.2 (`28/11/2026`, `219 Modelos` — Novos Recordes `108` e `107` Pts)
+
+* **Prova Oficial JSON:** [`proof_omega_world_beater_v4.json`](proof_omega_world_beater_v4.json) | **Relatório Completo:** [`../RELATORIO_OMEGA_WORLD_BEATER_v4.md`](../RELATORIO_OMEGA_WORLD_BEATER_v4.md)
+* **Configuração Segura CPU-Only (`Xeon 10c 0x5555500`, `mmap`, `KV q8_0`, `-c 4096`, `--reasoning-budget 768`):**
+  1. **🥇 #1 Mundial: `Qwen3.6-35B-A3B-Claude-4.7-Opus-APEX-MTP [Omega-v4.2]` (`I-Mini`, `13.29 GiB`) = `108 pts`** (`13A: 36→38/39` | `Opus: 5→7/10` [`04, 05` RLM + `06..10` Base] | **`TG=11.61 t/s`** | `PP=24.34 t/s`).
+  2. **🥈 #2 Mundial: `Qwen3-30B-A3B-YOYO-V2-Claude-4.6-Opus [Omega-v4]` (`i1-IQ3_M`, `12.58 GiB`) = `107 pts`** (`13A: 37→37/39` | `Opus: 6→7/10` [`09` RLM + `04..08, 10` Base] | **`TG=7.87 t/s`** | `PP=10.79 t/s`).
+  3. **#4 Geral (Mais rápido nos 97 pts): `OpenAI-gpt-oss-20B-Claude-4.5-Opus-Heretic-i1` (`i1-IQ4_XS`, `11.27 GiB`) = `97 pts`** (`13A: 35→37/39` | `Opus: 4→6/10` — único a resolver `OPUS_03` Dijkstra 2D + `OPUS_10` via RLM v4.2 | **`TG=13.51 t/s`** | `PP=24.61 t/s`).
+  4. **#5 Geral: `gemma-4-26b-a4b-opus-4.7-distilled` (`Q3_K_M`, `12.37 GiB`) = `97 pts`** (`13A: 36→37/39` | `Opus: 5→6/10` | **`TG=11.15 t/s`** | `PP=26.04 t/s`).
+  5. **#7 Geral: `gemma-4-26B-A4B-it-Claude-Opus-Distill-APEX` (`I-Mini`, `12.09 GiB`) = `97 pts`** (`13A: 37→37/39` | `Opus: 6→6/10` zero-shot | **`TG=9.48 t/s`** | `PP=23.36 t/s`).
+  6. **#9 Geral: `Qwen3.6-35B-A3B-Claude-4.7-Opus-Reasoning-Distilled` (`i1-IQ3_XS`, `13.49 GiB`) = `97 pts`** (`13A: 37→37/39` | `Opus: 6→6/10` zero-shot | **`TG=7.94 t/s`** | `PP=20.09 t/s`).
+  7. **`GLM-4.7-Flash-Claude-Opus-4.5-High-Reasoning-Distill-v2` (`i1-IQ3_XS`, `11.50 GiB`) = `44 pts`** (`13A: 30→34/39` | `Opus: 1→1/10` | `TG=6.52 t/s` | `PP=16.50 t/s`).
+  8. **Arena v3 (`proof_omega_tier1_master_arena_v3.json`):** `OmniCoder-Qwen3.5-9B-Claude-4.6-Opus-v2 [Q4_K_M]` = **`87 pts`** (`13A: 34→37/39` | `Opus: 5→5/10` | `TG=7.02 t/s`, #1 da classe 9B).

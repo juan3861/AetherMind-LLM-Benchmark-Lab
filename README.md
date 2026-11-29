@@ -3,7 +3,7 @@
 
 > [!TIP]
 > ### 🚀 [ACESSAR PAINEL INTERATIVO RENDERIZADO (GITHUB PAGES)](https://juan3861.github.io/AetherMind-LLM-Benchmark-Lab/)
-> **Clique no link acima para abrir o dashboard web compilado e interativo com busca, camadas retráteis e métricas de todos os 132 modelos.**
+> **Clique no link acima para abrir o dashboard web compilado e interativo com busca, camadas retráteis e métricas de todos os 219 modelos (incl. Recordes 108 pts & 107 pts).**
 
 [![Live Web Dashboard](https://img.shields.io/badge/Live_Dashboard-GitHub_Pages_Interactive-success?style=for-the-badge&logo=github)](https://juan3861.github.io/AetherMind-LLM-Benchmark-Lab/)
 
@@ -18,11 +18,13 @@
 
 | Resource / Directory | Description | Audience |
 | :--- | :--- | :--- |
-| 📄 **[`README.md`](README.md)** *(This Document)* | Laboratory Manifesto, Dual-Testbed Hardware Specs (RX 580 Vulkan + Dual Xeon AVX2), Hall of Fame Champions across every weight class (**100M to 35B+**), Complete Cross-Scale Pareto Ladder, Full 35-Model Master Telemetry (`350M–7B`), Area-by-Area (`A01`–`A13`) & Opus Hard (`OPUS_01`–`OPUS_10`) Matrices, Direct `.gguf` Download Catalog, and Empirical Laws. | Engineers, Researchers & Autonomous AI Agents |
+| 📄 **[`README.md`](README.md)** *(This Document)* | Laboratory Manifesto, Dual-Testbed Hardware Specs (RX 580 Vulkan + Dual Xeon AVX2), Hall of Fame Champions across every weight class (**100M to 35B+** — now **`219` unified models**, new **`108` pts** & **`107` pts** world records), Complete Cross-Scale Pareto Ladder, and Empirical Laws. | Engineers, Researchers & Autonomous AI Agents |
+| 🏆 **[`RELATORIO_OMEGA_WORLD_BEATER_v4.md`](RELATORIO_OMEGA_WORLD_BEATER_v4.md)** | **Arena World-Beater v4 / v4.2 (`28/11/2026`, `219 Modelos`):** Superação do recorde histórico de `98 pts` (`108 pts @ 11.61 t/s` e `107 pts @ 7.87 t/s`), quadrilha multi-arquitetura nos `97 pts` (`GPT-OSS-20B 13.51 t/s`, `Gemma-4-26B-A4B 9.48–11.15 t/s`), `GLM-4.7-Flash` (`44 pts`) e forense RX 580 (`LiveKernelEvent 141`). | Benchmark Reproducers & Autonomous Evaluators |
+| 🥇 **[`RELATORIO_OMEGA_TIER1_MASTER_ARENA_v3.md`](RELATORIO_OMEGA_TIER1_MASTER_ARENA_v3.md)** | **Arena Tier-1 v3 (`27/11/2026`):** Consagração do rei `9B` `OmniCoder-Qwen3.5-9B-Claude-4.6-Opus-v2` (`87 pts @ 7.02 t/s`) e empate no teto de 13 Áreas (`Qwen3.5-9B-Fable-5 = 38/39`). | 4B–9B Tier Curators |
 | 🧪 **[`TEST_SUITE_13_AREAS_39_QUESTIONS_AND_10_OPUS_HARD.md`](TEST_SUITE_13_AREAS_39_QUESTIONS_AND_10_OPUS_HARD.md)** | Complete verbatim prompts, formal verification schemas, AST inspection rules, and `pytest` unit assertions for all **13 Cognitive Areas (39 tests)** and all **10 Opus Hard Algorithmic Challenges**. | Benchmark Reproducers & Autonomous Evaluators |
-| 📊 **[`FULL_BENCHMARK_RESULTS_AND_MODELS_CATALOG.md`](FULL_BENCHMARK_RESULTS_AND_MODELS_CATALOG.md)** | Exhaustive **100M to 35B+** model-by-model dossier across all 11 weight tiers & 20 historical sections (`110+` bare-metal evaluations), teacher/distiller lineage, exact quantization trade-off curves, and deep architectural diagnostics. | Model Curators & Systems Architects |
-| ⚙️ **[`suite/`](suite/)** | **52 executable Python benchmark harnesses & empirical auditors** (`benchmark_13_areas_39_testes.py`, `duelo_nivel_opus_8b_vs_9b.py`, `tournament_*.py`, `torneio_*.py`, `duelo_*.py`, `test_audit_*.py`, `audit_*.py`). | Bare-Metal Automation & CI/CD Verification |
-| 🔐 **[`proofs/`](proofs/)** | **47 immutable empirical proof artifacts** (`44` `proof_*.json` telemetry logs + `master_index_benchmarks_executados.json` + `catalogo_mestre_benchmarks_historicos.json` + `MASTER_LIVRO_SAGRADO_BENCHMARKS.md`). | Cryptographic / Empirical Audit & Citation |
+| 📊 **[`FULL_BENCHMARK_RESULTS_AND_MODELS_CATALOG.md`](FULL_BENCHMARK_RESULTS_AND_MODELS_CATALOG.md)** | Exhaustive **100M to 35B+** model-by-model dossier across all weight tiers (`219` unified evaluations), teacher/distiller lineage, exact quantization trade-off curves, and deep architectural diagnostics. | Model Curators & Systems Architects |
+| ⚙️ **[`suite/`](suite/)** | **Executable Python benchmark harnesses & empirical auditors** (including `run_omega_world_beater_v4.py`, `benchmark_13_areas_39_testes.py`, `duelo_nivel_opus_8b_vs_9b.py`, `tournament_*.py`). | Bare-Metal Automation & CI/CD Verification |
+| 🔐 **[`proofs/`](proofs/)** | **Immutable empirical proof artifacts** (`proof_omega_world_beater_v4.json`, `proof_omega_tier1_master_arena_v3.json`, `44+` `proof_*.json` telemetry logs, `master_index_benchmarks_executados.json`, `MASTER_LIVRO_SAGRADO_BENCHMARKS.md`). | Cryptographic / Empirical Audit & Citation |
 
 ---
 
@@ -62,9 +64,18 @@ All checkpoints across the **100M to 35B+** laboratory (`110+` historical and ba
 
 ---
 
-## 3. Hall of Fame — Champions by Every Weight Class (100M to 35B+)
+## 3. Hall of Fame — Champions by Every Weight Class (100M to 35B+ — `219` Models)
 
-Below are the undisputed champions across all **8 weight classes from `100M` to `35B`**, selected by empirical dominance across **13 Cognitive Areas (39 questions)**, **10 Opus Hard Challenges (AST/`pytest`)**, and **GPU/CPU tokens-per-second throughput**.
+> [!IMPORTANT]
+> ### 🏆 Atualização Histórica — Arena World-Beater v4 / v4.2 (`28/11/2026`, `219 Modelos Unificados`)
+> O antigo recorde absoluto do laboratório (**`98 pts`** de `yuxinlu1-Gemma4-12B-Agentic-Fable5-Composer25`) foi **superado por dois novos campeões MoE** com **Omega-RLM v4.2 (`-c 4096`, `--reasoning-budget 768`, CPU-only Xeon 10c `mmap`)**:
+> - **🥇 #1 Mundial Absoluto:** **`Qwen3.6-35B-A3B-Claude-4.7-Opus-APEX-MTP [Omega-v4.2]` (`I-Mini`, `13.29 GiB`) = `108 pontos`** (`13A: 36→38/39` | `Opus: 5→7/10` | **`11.61 t/s`**) — veja [`RELATORIO_OMEGA_WORLD_BEATER_v4.md`](RELATORIO_OMEGA_WORLD_BEATER_v4.md) e [`proofs/proof_omega_world_beater_v4.json`](proofs/proof_omega_world_beater_v4.json).
+> - **🥈 #2 Mundial Absoluto:** **`Qwen3-30B-A3B-YOYO-V2-Claude-4.6-Opus [Omega-v4]` (`i1-IQ3_M`, `12.58 GiB`) = `107 pontos`** (`13A: 37→37/39` | `Opus: 6→7/10` | **`7.87 t/s`**).
+> - **⚡ Novo Bloco Multi-Arquitetura nos `97 pts` (`7.94 – 13.51 t/s`):** **`OpenAI-gpt-oss-20B-Claude-4.5-Opus-Heretic-i1`** (**`13.51 t/s`**, único a resolver `OPUS_03` Dijkstra 2D!), **`gemma-4-26b-a4b-opus-4.7-distilled`** (`11.15 t/s`), **`gemma-4-26B-A4B-it-Claude-Opus-Distill-APEX`** (`9.48 t/s`) e **`Qwen3.6-35B-A3B-Claude-4.7-Opus-Reasoning-Distilled [i1-IQ3_XS]`** (`7.94 t/s`).
+> - **Rei `9B` (Arena v3):** **`OmniCoder-Qwen3.5-9B-Claude-4.6-Opus-v2 [Q4_K_M]` = `87 pontos`** (`34→37/39`, `5/10` Opus zero-shot, `7.02 t/s`).
+> - **Arquitetura `GLM-4.7-Flash`:** **`GLM-4.7-Flash-Claude-Opus-4.5-High-Reasoning-Distill-v2 [i1-IQ3_XS]` = `44 pontos`** (`30→34/39`, `1/10` Opus, `6.52 t/s`).
+
+Below are the undisputed champions across all **8 weight classes from `100M` to `35B+`**, selected by empirical dominance across **13 Cognitive Areas (39 questions)**, **10 Opus Hard Challenges (AST/`pytest`)**, and **GPU/CPU tokens-per-second throughput**.
 
 ---
 

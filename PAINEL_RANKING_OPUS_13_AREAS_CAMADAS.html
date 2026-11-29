@@ -127,7 +127,7 @@
   <header>
     <div>
       <h1>🏆 AetherMind — Ranking Matemático Oficial (13 Áreas + 10 Opus Hard)</h1>
-      <div class="subtitle">Apenas modelos auditados em <b>ambas</b> as baterias (39 perguntas + 10 desafios Opus Hard) — <b>211 modelos</b> em <b>8 categorias</b>.</div>
+      <div class="subtitle">Apenas modelos auditados em <b>ambas</b> as baterias (39 perguntas + 10 desafios Opus Hard) — <b>219 modelos</b> em <b>8 categorias</b>.</div>
     </div>
     <div class="controls">
       <input type="search" id="searchInput" placeholder="Buscar modelo ou quant (ex: Q5_K_M)...">
@@ -234,28 +234,28 @@
     
     <div class="sum-card">
       <div class="sum-cat">7. Titãs Intermediários (20B – 27B)</div>
-      <div class="sum-model">🏆 gpt-oss-20b-antidoom <span class="qbadge">IQ4_XS</span></div>
+      <div class="sum-model">🏆 OpenAI-gpt-oss-20B-Claude-4.5-Opus-Heretic-i1 <span class="qbadge">IQ4_XS</span></div>
       <div class="sum-metrics">
         <span><b>97</b> pts <small>(73.9%)</small></span>
         <span>13A: <b>37/39</b></span>
         <span>Opus: <b>6/10</b></span>
-        <span>Vel: <b>10.09 t/s</b></span>
-        <span>RLM: <b>Sim (+1A / +4O)</b></span>
+        <span>Vel: <b>13.51 t/s</b></span>
+        <span>RLM: <b>Sim (+2A / +2O)</b></span>
       </div>
-      <div class='fast-note'>⚡ Mais rápido do Top 3: <b>gpt-oss-20b-gpt-5-codex-distill [Q8_0]</b> (11.68 t/s | 83 pts)</div>
+      
     </div>
     
     <div class="sum-card">
       <div class="sum-cat">8. Super Titãs (30B – 35B+)</div>
-      <div class="sum-model">🏆 Qwen3-30B-A3B-YOYO-V2-Claude-4.6-Opus-High-INSTRUCT <span class="qbadge">IQ3_M</span></div>
+      <div class="sum-model">🏆 Qwen3.6-35B-A3B-Claude-4.7-Opus-APEX-MTP [Omega-v4.2] <span class="qbadge">I-MINI</span></div>
       <div class="sum-metrics">
-        <span><b>97</b> pts <small>(73.9%)</small></span>
-        <span>13A: <b>37/39</b></span>
-        <span>Opus: <b>6/10</b></span>
-        <span>Vel: <b>8.72 t/s</b></span>
-        <span>RLM: <b>Sim (+0A / +0O)</b></span>
+        <span><b>108</b> pts <small>(81.0%)</small></span>
+        <span>13A: <b>38/39</b></span>
+        <span>Opus: <b>7/10</b></span>
+        <span>Vel: <b>11.61 t/s</b></span>
+        <span>RLM: <b>Sim (+2A / +2O)</b></span>
       </div>
-      <div class='fast-note'>⚡ Mais rápido do Top 3: <b>Qwen3-Coder-30B-A3B-Instruct [Q3_K_M]</b> (15.09 t/s | 86 pts)</div>
+      
     </div>
     
   </div>
@@ -2887,7 +2887,7 @@
     <section class="cat-section" data-cat="6. Pesados Densos (12B – 14B)">
       <div class="cat-header">
         <h2>6. Pesados Densos (12B – 14B)</h2>
-        <span class="count-pill">9 modelos auditados • 1 riscados (<30A/>500M ou <3 t/s)</span>
+        <span class="count-pill">10 modelos auditados • 1 riscados (<30A/>500M ou <3 t/s)</span>
       </div>
 
       <div class="champ-box">
@@ -2939,7 +2939,7 @@
       </details>
 
       <details class="layer-details">
-        <summary>📊 Abrir Todos os 9 Modelos Testados Nesta Categoria + Análise Individual</summary>
+        <summary>📊 Abrir Todos os 10 Modelos Testados Nesta Categoria + Análise Individual</summary>
         <div class="table-wrap">
           <table>
             <thead>
@@ -3039,6 +3039,19 @@
         </tr>
         <tr class="model-row">
           <td>#8</td>
+          <td><b>GLM-4.7-Flash-Claude-Opus-4.5-High-Reasoning-Distill-v2</b></td>
+          <td><span class="qbadge">IQ3_XS</span></td>
+          <td>11.50 GB</td>
+          <td><span class="heat-badge heat-1">34/39</span> <small>(30➔34)</small></td>
+          <td><span class="">1/10</span> <small>(1➔1)</small></td>
+          <td>Sim (+4A / +0O)</td>
+          <td><span class="heat-badge heat-2">6.52 t/s</span></td>
+          <td>-</td>
+          <td><span class="pts-pill">44 pts</span></td>
+          <td class="obs-col">Resolveu 1/10 Opus; aprovado geral (34/39); ganhou +4A/+0O com Lambda-RLM; elegível Lambda &gt;=6 t/s (6.5 t/s).</td>
+        </tr>
+        <tr class="model-row">
+          <td>#9</td>
           <td><b>Qwen3-14B-GPT-5.2-High-Reasoning-Distill</b></td>
           <td><span class="qbadge">Q4_K_M</span></td>
           <td>8.38 GB</td>
@@ -3051,7 +3064,7 @@
           <td class="obs-col">Resolveu 1/10 Opus; aprovado geral (33/39); resultado puro sem ajuda RLM; abaixo do piso 6 t/s (4.8 t/s).</td>
         </tr>
         <tr class="model-row row-struck">
-          <td>#9</td>
+          <td>#10</td>
           <td><b>unsloth-Phi-4-reasoning-14B</b><span class='struck-pill'>&lt;3t/s</span></td>
           <td><span class="qbadge">Q4_K_M</span></td>
           <td>8.43 GB</td>
@@ -3071,21 +3084,21 @@
     <section class="cat-section" data-cat="7. Titãs Intermediários (20B – 27B)">
       <div class="cat-header">
         <h2>7. Titãs Intermediários (20B – 27B)</h2>
-        <span class="count-pill">11 modelos auditados • 4 riscados (<30A/>500M ou <3 t/s)</span>
+        <span class="count-pill">14 modelos auditados • 4 riscados (<30A/>500M ou <3 t/s)</span>
       </div>
 
       <div class="champ-box">
         <div class="champ-left">
           <span class="badge-champ">🏆 CAMPEÃO DA CATEGORIA</span>
-          <h3>gpt-oss-20b-antidoom <span class="qbadge">IQ4_XS</span></h3>
-          <p class="champ-note">Elite Suprema Opus (6/10); quase gabarito 13A (37/39); ganhou +1A/+4O com Lambda-RLM; elegível Lambda &gt;=6 t/s (10.1 t/s).</p>
-          <div class='fast-note'>⚡ Mais rápido do Top 3: <b>gpt-oss-20b-gpt-5-codex-distill [Q8_0]</b> (11.68 t/s | 83 pts)</div>
+          <h3>OpenAI-gpt-oss-20B-Claude-4.5-Opus-Heretic-i1 <span class="qbadge">IQ4_XS</span></h3>
+          <p class="champ-note">Elite Suprema Opus (6/10); quase gabarito 13A (37/39); ganhou +2A/+2O com Lambda-RLM; elegível Lambda &gt;=6 t/s (13.5 t/s).</p>
+          
         </div>
         <div class="champ-stats">
           <div class="stat"><label>13 Áreas</label><b>37/39</b></div>
           <div class="stat"><label>Opus Hard</label><b>6/10</b></div>
-          <div class="stat"><label>RLM / Lambda</label><b>Sim (+1A / +4O)</b></div>
-          <div class="stat"><label>Velocidade</label><b>10.09 t/s</b></div>
+          <div class="stat"><label>RLM / Lambda</label><b>Sim (+2A / +2O)</b></div>
+          <div class="stat"><label>Velocidade</label><b>13.51 t/s</b></div>
           <div class="stat accent"><label>Pontuação</label><b>97 pts</b></div>
         </div>
       </div>
@@ -3100,30 +3113,30 @@
             <tbody>
         <tr>
           <td>🥈 #2</td>
-          <td><b>gpt-oss-20b-gpt-5-codex-distill</b> ⚡ <i>Mais rápido do Top 3</i></td>
-          <td><span class="qbadge">Q8_0</span></td>
-          <td><span class="heat-badge heat-1">33/39</span> <small>(Base 30)</small></td>
-          <td><span class="heat-badge heat-3">5/10</span> <small>(Base 3)</small></td>
-          <td>Sim (+3A / +2O)</td>
-          <td><span class="heat-badge heat-4">11.68 t/s</span></td>
-          <td><span class="pts-pill">83 pts</span> <small>(63.8%)</small></td>
+          <td><b>gemma-4-26b-a4b-opus-4.7-distilled</b></td>
+          <td><span class="qbadge">Q3_K_M</span></td>
+          <td><span class="heat-badge heat-3">37/39</span> <small>(Base 36)</small></td>
+          <td><span class="heat-badge heat-4">6/10</span> <small>(Base 5)</small></td>
+          <td>Sim (+1A / +1O)</td>
+          <td><span class="heat-badge heat-4">11.15 t/s</span></td>
+          <td><span class="pts-pill">97 pts</span> <small>(73.9%)</small></td>
         </tr>
         <tr>
           <td>🥉 #3</td>
-          <td><b>gemma-4-26b-a4b-opus-4.7-distilled.Q4_K_M</b></td>
-          <td><span class="qbadge">Q4_K_M</span></td>
-          <td><span class="heat-badge heat-1">34/39</span> <small>(Base 25)</small></td>
-          <td><span class="">2/10</span> <small>(Base 1)</small></td>
-          <td>Sim (+9A / +1O)</td>
-          <td><span class="heat-badge heat-3">8.69 t/s</span></td>
-          <td><span class="pts-pill">54 pts</span> <small>(46.9%)</small></td>
+          <td><b>gpt-oss-20b-antidoom</b></td>
+          <td><span class="qbadge">IQ4_XS</span></td>
+          <td><span class="heat-badge heat-3">37/39</span> <small>(Base 36)</small></td>
+          <td><span class="heat-badge heat-4">6/10</span> <small>(Base 2)</small></td>
+          <td>Sim (+1A / +4O)</td>
+          <td><span class="heat-badge heat-3">10.09 t/s</span></td>
+          <td><span class="pts-pill">97 pts</span> <small>(73.9%)</small></td>
         </tr></tbody>
           </table>
         </div>
       </details>
 
       <details class="layer-details">
-        <summary>📊 Abrir Todos os 11 Modelos Testados Nesta Categoria + Análise Individual</summary>
+        <summary>📊 Abrir Todos os 14 Modelos Testados Nesta Categoria + Análise Individual</summary>
         <div class="table-wrap">
           <table>
             <thead>
@@ -3132,6 +3145,32 @@
             <tbody>
         <tr class="model-row">
           <td>#1</td>
+          <td><b>OpenAI-gpt-oss-20B-Claude-4.5-Opus-Heretic-i1</b></td>
+          <td><span class="qbadge">IQ4_XS</span></td>
+          <td>11.27 GB</td>
+          <td><span class="heat-badge heat-3">37/39</span> <small>(35➔37)</small></td>
+          <td><span class="heat-badge heat-4">6/10</span> <small>(4➔6)</small></td>
+          <td>Sim (+2A / +2O)</td>
+          <td><span class="heat-badge heat-4">13.51 t/s</span></td>
+          <td>-</td>
+          <td><span class="pts-pill">97 pts</span></td>
+          <td class="obs-col">Elite Suprema Opus (6/10); quase gabarito 13A (37/39); ganhou +2A/+2O com Lambda-RLM; elegível Lambda &gt;=6 t/s (13.5 t/s).</td>
+        </tr>
+        <tr class="model-row">
+          <td>#2</td>
+          <td><b>gemma-4-26b-a4b-opus-4.7-distilled</b></td>
+          <td><span class="qbadge">Q3_K_M</span></td>
+          <td>12.37 GB</td>
+          <td><span class="heat-badge heat-3">37/39</span> <small>(36➔37)</small></td>
+          <td><span class="heat-badge heat-4">6/10</span> <small>(5➔6)</small></td>
+          <td>Sim (+1A / +1O)</td>
+          <td><span class="heat-badge heat-4">11.15 t/s</span></td>
+          <td>-</td>
+          <td><span class="pts-pill">97 pts</span></td>
+          <td class="obs-col">Elite Suprema Opus (6/10); quase gabarito 13A (37/39); ganhou +1A/+1O com Lambda-RLM; elegível Lambda &gt;=6 t/s (11.2 t/s).</td>
+        </tr>
+        <tr class="model-row">
+          <td>#3</td>
           <td><b>gpt-oss-20b-antidoom</b></td>
           <td><span class="qbadge">IQ4_XS</span></td>
           <td>11.27 GB</td>
@@ -3144,7 +3183,20 @@
           <td class="obs-col">Elite Suprema Opus (6/10); quase gabarito 13A (37/39); ganhou +1A/+4O com Lambda-RLM; elegível Lambda &gt;=6 t/s (10.1 t/s).</td>
         </tr>
         <tr class="model-row">
-          <td>#2</td>
+          <td>#4</td>
+          <td><b>gemma-4-26B-A4B-it-Claude-Opus-Distill-APEX</b></td>
+          <td><span class="qbadge">I-MINI</span></td>
+          <td>12.09 GB</td>
+          <td><span class="heat-badge heat-3">37/39</span> <small>(37➔37)</small></td>
+          <td><span class="heat-badge heat-4">6/10</span> <small>(6➔6)</small></td>
+          <td>Sim (+0A / +0O)</td>
+          <td><span class="heat-badge heat-3">9.48 t/s</span></td>
+          <td>-</td>
+          <td><span class="pts-pill">97 pts</span></td>
+          <td class="obs-col">Elite Suprema Opus (6/10); quase gabarito 13A (37/39); testado sob Lambda-RLM (sem ganho extra); elegível Lambda &gt;=6 t/s (9.5 t/s).</td>
+        </tr>
+        <tr class="model-row">
+          <td>#5</td>
           <td><b>gpt-oss-20b-gpt-5-codex-distill</b></td>
           <td><span class="qbadge">Q8_0</span></td>
           <td>11.28 GB</td>
@@ -3157,7 +3209,7 @@
           <td class="obs-col">Elite Suprema Opus (5/10); aprovado geral (33/39); ganhou +3A/+2O com Lambda-RLM; elegível Lambda &gt;=6 t/s (11.7 t/s).</td>
         </tr>
         <tr class="model-row">
-          <td>#3</td>
+          <td>#6</td>
           <td><b>gemma-4-26b-a4b-opus-4.7-distilled.Q4_K_M</b></td>
           <td><span class="qbadge">Q4_K_M</span></td>
           <td>15.64 GB</td>
@@ -3170,7 +3222,7 @@
           <td class="obs-col">Resolveu 2/10 Opus; aprovado geral (34/39); ganhou +9A/+1O com Lambda-RLM; elegível Lambda &gt;=6 t/s (8.7 t/s).</td>
         </tr>
         <tr class="model-row">
-          <td>#4</td>
+          <td>#7</td>
           <td><b>gemopus-4-26B-A4B-APEX-Balanced</b></td>
           <td><span class="qbadge">Q4_K_M</span></td>
           <td>18.17 GB</td>
@@ -3183,7 +3235,7 @@
           <td class="obs-col">Resolveu 2/10 Opus; aprovado geral (34/39); ganhou +12A/+1O com Lambda-RLM; abaixo do piso 6 t/s (4.0 t/s).</td>
         </tr>
         <tr class="model-row">
-          <td>#5</td>
+          <td>#8</td>
           <td><b>OpenAI-gpt-oss-20B-Claude-4.5-Opus-Heretic-Uncensored</b></td>
           <td><span class="qbadge">IQ4_XS</span></td>
           <td>11.27 GB</td>
@@ -3196,7 +3248,7 @@
           <td class="obs-col">Resolveu 2/10 Opus; aprovado geral (33/39); ganhou +1A/+0O com Lambda-RLM; elegível Lambda &gt;=6 t/s (11.9 t/s).</td>
         </tr>
         <tr class="model-row">
-          <td>#6</td>
+          <td>#9</td>
           <td><b>Gemopus-4-26B-A4B-it-Preview-Q4_K_M</b></td>
           <td><span class="qbadge">Q4_K_M</span></td>
           <td>15.64 GB</td>
@@ -3209,7 +3261,7 @@
           <td class="obs-col">Resolveu 2/10 Opus; aprovado geral (32/39); ganhou +5A/+1O com Lambda-RLM; elegível Lambda &gt;=6 t/s (8.3 t/s).</td>
         </tr>
         <tr class="model-row row-struck">
-          <td>#7</td>
+          <td>#10</td>
           <td><b>gpt-oss-20b-gpt-5-codex-distill</b><span class='struck-pill'>&lt;30A</span></td>
           <td><span class="qbadge">F16</span></td>
           <td>12.85 GB</td>
@@ -3222,7 +3274,7 @@
           <td class="obs-col">Resolveu 2/10 Opus; abaixo de 30 em 13A (28/39); testado sob Lambda-RLM (sem ganho extra); elegível Lambda &gt;=6 t/s (8.8 t/s).</td>
         </tr>
         <tr class="model-row">
-          <td>#8</td>
+          <td>#11</td>
           <td><b>gemma-4-26B-A4B-it-Claude-Opus-Distill-v2</b></td>
           <td><span class="qbadge">Q4_K_M</span></td>
           <td>15.64 GB</td>
@@ -3235,7 +3287,7 @@
           <td class="obs-col">Resolveu 1/10 Opus; aprovado geral (34/39); ganhou +5A/+0O com Lambda-RLM; abaixo do piso 6 t/s (5.1 t/s).</td>
         </tr>
         <tr class="model-row row-struck">
-          <td>#9</td>
+          <td>#12</td>
           <td><b>TeichAI-Gemma4-26B-A4B-Opus-MoE</b><span class='struck-pill'>&lt;30A</span></td>
           <td><span class="qbadge">Q4_K_M</span></td>
           <td>12.37 GB</td>
@@ -3248,7 +3300,7 @@
           <td class="obs-col">0/10 Opus; limitado em 13A (22/39); ganhou +8A/+0O com Lambda-RLM; elegível Lambda &gt;=6 t/s (14.7 t/s).</td>
         </tr>
         <tr class="model-row row-struck">
-          <td>#10</td>
+          <td>#13</td>
           <td><b>Qwen3.8-27B-Fable-Distill-IQ4_XS</b><span class='struck-pill'>&lt;30A</span><span class='struck-pill'>&lt;3t/s</span></td>
           <td><span class="qbadge">IQ4_XS</span></td>
           <td>14.94 GB</td>
@@ -3261,7 +3313,7 @@
           <td class="obs-col">0/10 Opus; limitado em 13A (20/39); testado sob Lambda-RLM (sem ganho extra); crítico &lt;3 t/s (2.5 t/s).</td>
         </tr>
         <tr class="model-row row-struck">
-          <td>#11</td>
+          <td>#14</td>
           <td><b>Qwen3.8-27B-TurboFCFusion-Heretic-NEO-CODER</b><span class='struck-pill'>&lt;30A</span><span class='struck-pill'>&lt;3t/s</span></td>
           <td><span class="qbadge">IQ4_XS</span></td>
           <td>15.44 GB</td>
@@ -3281,22 +3333,22 @@
     <section class="cat-section" data-cat="8. Super Titãs (30B – 35B+)">
       <div class="cat-header">
         <h2>8. Super Titãs (30B – 35B+)</h2>
-        <span class="count-pill">15 modelos auditados • 5 riscados (<30A/>500M ou <3 t/s)</span>
+        <span class="count-pill">19 modelos auditados • 5 riscados (<30A/>500M ou <3 t/s)</span>
       </div>
 
       <div class="champ-box">
         <div class="champ-left">
           <span class="badge-champ">🏆 CAMPEÃO DA CATEGORIA</span>
-          <h3>Qwen3-30B-A3B-YOYO-V2-Claude-4.6-Opus-High-INSTRUCT <span class="qbadge">IQ3_M</span></h3>
-          <p class="champ-note">Elite Suprema Opus (6/10); quase gabarito 13A (37/39); testado sob Lambda-RLM (sem ganho extra); elegível Lambda &gt;=6 t/s (8.7 t/s).</p>
-          <div class='fast-note'>⚡ Mais rápido do Top 3: <b>Qwen3-Coder-30B-A3B-Instruct [Q3_K_M]</b> (15.09 t/s | 86 pts)</div>
+          <h3>Qwen3.6-35B-A3B-Claude-4.7-Opus-APEX-MTP [Omega-v4.2] <span class="qbadge">I-MINI</span></h3>
+          <p class="champ-note">Elite Suprema Opus (7/10); quase gabarito 13A (38/39); ganhou +2A/+2O com Lambda-RLM; elegível Lambda &gt;=6 t/s (11.6 t/s).</p>
+          
         </div>
         <div class="champ-stats">
-          <div class="stat"><label>13 Áreas</label><b>37/39</b></div>
-          <div class="stat"><label>Opus Hard</label><b>6/10</b></div>
-          <div class="stat"><label>RLM / Lambda</label><b>Sim (+0A / +0O)</b></div>
-          <div class="stat"><label>Velocidade</label><b>8.72 t/s</b></div>
-          <div class="stat accent"><label>Pontuação</label><b>97 pts</b></div>
+          <div class="stat"><label>13 Áreas</label><b>38/39</b></div>
+          <div class="stat"><label>Opus Hard</label><b>7/10</b></div>
+          <div class="stat"><label>RLM / Lambda</label><b>Sim (+2A / +2O)</b></div>
+          <div class="stat"><label>Velocidade</label><b>11.61 t/s</b></div>
+          <div class="stat accent"><label>Pontuação</label><b>108 pts</b></div>
         </div>
       </div>
 
@@ -3310,30 +3362,30 @@
             <tbody>
         <tr>
           <td>🥈 #2</td>
-          <td><b>Qwen3-30B-A3B-Thinking-2507-Claude-4.5-Sonnet-High-Reasoning-Distill-q4_k_m</b></td>
-          <td><span class="qbadge">Q4_K_M</span></td>
-          <td><span class="">30/39</span> <small>(Base 16)</small></td>
-          <td><span class="heat-badge heat-4">6/10</span> <small>(Base 3)</small></td>
-          <td>Sim (+14A / +3O)</td>
-          <td><span class="">3.65 t/s</span></td>
-          <td><span class="pts-pill">90 pts</span> <small>(66.8%)</small></td>
+          <td><b>Qwen3-30B-A3B-YOYO-V2-Claude-4.6-Opus [Omega-v4]</b></td>
+          <td><span class="qbadge">IQ3_M</span></td>
+          <td><span class="heat-badge heat-3">37/39</span> <small>(Base 37)</small></td>
+          <td><span class="heat-badge heat-4">7/10</span> <small>(Base 6)</small></td>
+          <td>Sim (+0A / +1O)</td>
+          <td><span class="heat-badge heat-2">7.87 t/s</span></td>
+          <td><span class="pts-pill">107 pts</span> <small>(79.9%)</small></td>
         </tr>
         <tr>
           <td>🥉 #3</td>
-          <td><b>Qwen3-Coder-30B-A3B-Instruct</b> ⚡ <i>Mais rápido do Top 3</i></td>
-          <td><span class="qbadge">Q3_K_M</span></td>
-          <td><span class="heat-badge heat-2">36/39</span> <small>(Base 36)</small></td>
-          <td><span class="heat-badge heat-3">5/10</span> <small>(Base 5)</small></td>
+          <td><b>Qwen3-30B-A3B-YOYO-V2-Claude-4.6-Opus-High-INSTRUCT</b></td>
+          <td><span class="qbadge">IQ3_M</span></td>
+          <td><span class="heat-badge heat-3">37/39</span> <small>(Base 37)</small></td>
+          <td><span class="heat-badge heat-4">6/10</span> <small>(Base 6)</small></td>
           <td>Sim (+0A / +0O)</td>
-          <td><span class="heat-badge heat-4">15.09 t/s</span></td>
-          <td><span class="pts-pill">86 pts</span> <small>(66.9%)</small></td>
+          <td><span class="heat-badge heat-3">8.72 t/s</span></td>
+          <td><span class="pts-pill">97 pts</span> <small>(73.9%)</small></td>
         </tr></tbody>
           </table>
         </div>
       </details>
 
       <details class="layer-details">
-        <summary>📊 Abrir Todos os 15 Modelos Testados Nesta Categoria + Análise Individual</summary>
+        <summary>📊 Abrir Todos os 19 Modelos Testados Nesta Categoria + Análise Individual</summary>
         <div class="table-wrap">
           <table>
             <thead>
@@ -3342,6 +3394,32 @@
             <tbody>
         <tr class="model-row">
           <td>#1</td>
+          <td><b>Qwen3.6-35B-A3B-Claude-4.7-Opus-APEX-MTP [Omega-v4.2]</b></td>
+          <td><span class="qbadge">I-MINI</span></td>
+          <td>13.29 GB</td>
+          <td><span class="heat-badge heat-3">38/39</span> <small>(36➔38)</small></td>
+          <td><span class="heat-badge heat-4">7/10</span> <small>(5➔7)</small></td>
+          <td>Sim (+2A / +2O)</td>
+          <td><span class="heat-badge heat-4">11.61 t/s</span></td>
+          <td>-</td>
+          <td><span class="pts-pill">108 pts</span></td>
+          <td class="obs-col">Elite Suprema Opus (7/10); quase gabarito 13A (38/39); ganhou +2A/+2O com Lambda-RLM; elegível Lambda &gt;=6 t/s (11.6 t/s).</td>
+        </tr>
+        <tr class="model-row">
+          <td>#2</td>
+          <td><b>Qwen3-30B-A3B-YOYO-V2-Claude-4.6-Opus [Omega-v4]</b></td>
+          <td><span class="qbadge">IQ3_M</span></td>
+          <td>12.58 GB</td>
+          <td><span class="heat-badge heat-3">37/39</span> <small>(37➔37)</small></td>
+          <td><span class="heat-badge heat-4">7/10</span> <small>(6➔7)</small></td>
+          <td>Sim (+0A / +1O)</td>
+          <td><span class="heat-badge heat-2">7.87 t/s</span></td>
+          <td>-</td>
+          <td><span class="pts-pill">107 pts</span></td>
+          <td class="obs-col">Elite Suprema Opus (7/10); quase gabarito 13A (37/39); ganhou +0A/+1O com Lambda-RLM; elegível Lambda &gt;=6 t/s (7.9 t/s).</td>
+        </tr>
+        <tr class="model-row">
+          <td>#3</td>
           <td><b>Qwen3-30B-A3B-YOYO-V2-Claude-4.6-Opus-High-INSTRUCT</b></td>
           <td><span class="qbadge">IQ3_M</span></td>
           <td>12.58 GB</td>
@@ -3354,7 +3432,20 @@
           <td class="obs-col">Elite Suprema Opus (6/10); quase gabarito 13A (37/39); testado sob Lambda-RLM (sem ganho extra); elegível Lambda &gt;=6 t/s (8.7 t/s).</td>
         </tr>
         <tr class="model-row">
-          <td>#2</td>
+          <td>#4</td>
+          <td><b>Qwen3.6-35B-A3B-Claude-4.7-Opus-Reasoning-Distilled</b></td>
+          <td><span class="qbadge">IQ3_XS</span></td>
+          <td>13.49 GB</td>
+          <td><span class="heat-badge heat-3">37/39</span> <small>(37➔37)</small></td>
+          <td><span class="heat-badge heat-4">6/10</span> <small>(6➔6)</small></td>
+          <td>Sim (+0A / +0O)</td>
+          <td><span class="heat-badge heat-2">7.94 t/s</span></td>
+          <td>-</td>
+          <td><span class="pts-pill">97 pts</span></td>
+          <td class="obs-col">Elite Suprema Opus (6/10); quase gabarito 13A (37/39); testado sob Lambda-RLM (sem ganho extra); elegível Lambda &gt;=6 t/s (7.9 t/s).</td>
+        </tr>
+        <tr class="model-row">
+          <td>#5</td>
           <td><b>Qwen3-30B-A3B-Thinking-2507-Claude-4.5-Sonnet-High-Reasoning-Distill-q4_k_m</b></td>
           <td><span class="qbadge">Q4_K_M</span></td>
           <td>17.28 GB</td>
@@ -3367,7 +3458,20 @@
           <td class="obs-col">Elite Suprema Opus (6/10); aprovado geral (30/39); ganhou +14A/+3O com Lambda-RLM; abaixo do piso 6 t/s (3.6 t/s).</td>
         </tr>
         <tr class="model-row">
-          <td>#3</td>
+          <td>#6</td>
+          <td><b>Qwen3.6-35B-A3B-Claude-4.7-Opus-APEX-MTP [Omega-v4]</b></td>
+          <td><span class="qbadge">I-MINI</span></td>
+          <td>13.29 GB</td>
+          <td><span class="heat-badge heat-3">38/39</span> <small>(36➔38)</small></td>
+          <td><span class="heat-badge heat-3">5/10</span> <small>(5➔5)</small></td>
+          <td>Sim (+2A / +0O)</td>
+          <td><span class="heat-badge heat-4">11.38 t/s</span></td>
+          <td>-</td>
+          <td><span class="pts-pill">88 pts</span></td>
+          <td class="obs-col">Elite Suprema Opus (5/10); quase gabarito 13A (38/39); ganhou +2A/+0O com Lambda-RLM; elegível Lambda &gt;=6 t/s (11.4 t/s).</td>
+        </tr>
+        <tr class="model-row">
+          <td>#7</td>
           <td><b>Qwen3-Coder-30B-A3B-Instruct</b></td>
           <td><span class="qbadge">Q3_K_M</span></td>
           <td>13.70 GB</td>
@@ -3380,7 +3484,7 @@
           <td class="obs-col">Elite Suprema Opus (5/10); quase gabarito 13A (36/39); testado sob Lambda-RLM (sem ganho extra); elegível Lambda &gt;=6 t/s (15.1 t/s).</td>
         </tr>
         <tr class="model-row">
-          <td>#4</td>
+          <td>#8</td>
           <td><b>Qwen3-30B-A3B-Thinking-Sonnet.i1-IQ3_M</b></td>
           <td><span class="qbadge">IQ3_M</span></td>
           <td>12.59 GB</td>
@@ -3393,7 +3497,7 @@
           <td class="obs-col">Elite Suprema Opus (5/10); aprovado geral (30/39); resultado puro sem ajuda RLM; elegível Lambda &gt;=6 t/s (6.8 t/s).</td>
         </tr>
         <tr class="model-row">
-          <td>#5</td>
+          <td>#9</td>
           <td><b>Qwen3-30B-A3B-Thinking-Sonnet.i1-IQ4_XS</b></td>
           <td><span class="qbadge">IQ4_XS</span></td>
           <td>15.24 GB</td>
@@ -3406,7 +3510,7 @@
           <td class="obs-col">Elite Suprema Opus (4/10); aprovado geral (30/39); resultado puro sem ajuda RLM; elegível Lambda &gt;=6 t/s (11.3 t/s).</td>
         </tr>
         <tr class="model-row">
-          <td>#6</td>
+          <td>#10</td>
           <td><b>Qwen3.6-35B-A3B-Claude-4.7-Opus-Reasoning-Distilled-APEX-MTP</b></td>
           <td><span class="qbadge">I-MINI</span></td>
           <td>13.29 GB</td>
@@ -3419,7 +3523,7 @@
           <td class="obs-col">Resolveu 3/10 Opus; quase gabarito 13A (38/39); ganhou +1A/+0O com Lambda-RLM; elegível Lambda &gt;=6 t/s (12.8 t/s).</td>
         </tr>
         <tr class="model-row">
-          <td>#7</td>
+          <td>#11</td>
           <td><b>Qwen_Qwen3-30B-A3B-IQ3_M</b></td>
           <td><span class="qbadge">IQ3_M</span></td>
           <td>13.11 GB</td>
@@ -3432,7 +3536,7 @@
           <td class="obs-col">Resolveu 2/10 Opus; quase gabarito 13A (36/39); ganhou +13A/+0O com Lambda-RLM; elegível Lambda &gt;=6 t/s (8.1 t/s).</td>
         </tr>
         <tr class="model-row">
-          <td>#8</td>
+          <td>#12</td>
           <td><b>Qwen_Qwen3-30B-A3B-Q4_K_M</b></td>
           <td><span class="qbadge">Q4_K_M</span></td>
           <td>17.35 GB</td>
@@ -3445,7 +3549,7 @@
           <td class="obs-col">Resolveu 2/10 Opus; quase gabarito 13A (35/39); ganhou +14A/+0O com Lambda-RLM; elegível Lambda &gt;=6 t/s (8.1 t/s).</td>
         </tr>
         <tr class="model-row row-struck">
-          <td>#9</td>
+          <td>#13</td>
           <td><b>Qwen3-30B-A3B-Thinking-2507-Q4_K_M</b><span class='struck-pill'>&lt;30A</span></td>
           <td><span class="qbadge">Q4_K_M</span></td>
           <td>17.28 GB</td>
@@ -3458,7 +3562,7 @@
           <td class="obs-col">Resolveu 3/10 Opus; limitado em 13A (19/39); ganhou +0A/+1O com Lambda-RLM; elegível Lambda &gt;=6 t/s (8.6 t/s).</td>
         </tr>
         <tr class="model-row row-struck">
-          <td>#10</td>
+          <td>#14</td>
           <td><b>Qwen3.5-35B-A3B-gemini-3.1-opus-4.6-reasoning</b><span class='struck-pill'>&lt;30A</span></td>
           <td><span class="qbadge">IQ3_XS</span></td>
           <td>13.49 GB</td>
@@ -3471,7 +3575,7 @@
           <td class="obs-col">Resolveu 2/10 Opus; abaixo de 30 em 13A (29/39); ganhou +12A/+0O com Lambda-RLM; elegível Lambda &gt;=6 t/s (7.5 t/s).</td>
         </tr>
         <tr class="model-row">
-          <td>#11</td>
+          <td>#15</td>
           <td><b>Qwen3.6-35B-A3B-Claude-4.7-Opus-Reasoning-Distilled</b></td>
           <td><span class="qbadge">Q4_K_M</span></td>
           <td>19.71 GB</td>
@@ -3484,7 +3588,7 @@
           <td class="obs-col">0/10 Opus; quase gabarito 13A (35/39); ganhou +21A/+0O com Lambda-RLM; abaixo do piso 6 t/s (3.1 t/s).</td>
         </tr>
         <tr class="model-row">
-          <td>#12</td>
+          <td>#16</td>
           <td><b>granite-4.0-h-small-Q4_K_M</b></td>
           <td><span class="qbadge">Q4_K_M</span></td>
           <td>18.14 GB</td>
@@ -3497,7 +3601,7 @@
           <td class="obs-col">0/10 Opus; aprovado geral (33/39); ganhou +28A/+0O com Lambda-RLM; abaixo do piso 6 t/s (4.2 t/s).</td>
         </tr>
         <tr class="model-row row-struck">
-          <td>#13</td>
+          <td>#17</td>
           <td><b>Qwopus3.6-35B-A3B-Coder-MTP-Q4_K_M</b><span class='struck-pill'>&lt;30A</span><span class='struck-pill'>&lt;3t/s</span></td>
           <td><span class="qbadge">Q4_K_M</span></td>
           <td>20.22 GB</td>
@@ -3510,7 +3614,7 @@
           <td class="obs-col">Resolveu 1/10 Opus; limitado em 13A (18/39); testado sob Lambda-RLM (sem ganho extra); crítico &lt;3 t/s (2.8 t/s).</td>
         </tr>
         <tr class="model-row row-struck">
-          <td>#14</td>
+          <td>#18</td>
           <td><b>fable-coder-35B-A3B-Q4_K_M</b><span class='struck-pill'>&lt;30A</span><span class='struck-pill'>&lt;3t/s</span></td>
           <td><span class="qbadge">Q4_K_M</span></td>
           <td>20.22 GB</td>
@@ -3523,7 +3627,7 @@
           <td class="obs-col">0/10 Opus; limitado em 13A (23/39); testado sob Lambda-RLM (sem ganho extra); crítico &lt;3 t/s (3.0 t/s).</td>
         </tr>
         <tr class="model-row row-struck">
-          <td>#15</td>
+          <td>#19</td>
           <td><b>Qwen3.5-35B-A3B-Q4_K_M</b><span class='struck-pill'>&lt;30A</span></td>
           <td><span class="qbadge">Q4_K_M</span></td>
           <td>20.50 GB</td>

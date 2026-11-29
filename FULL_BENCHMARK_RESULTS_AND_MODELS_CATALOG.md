@@ -929,3 +929,24 @@ otor-llm	est_audit_pesos_mosca_completo.py` (Certificado pelo `AetherMind_Strict
 | **`Granite-350M-Gemini3`** `F16` | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ✅ **RLM** 🎯 | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | **`0 ➔ 1/10`** |
 | **`Granite-350M-Gemini3`** `Q8_0` | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ✅ **Base** | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | **`1 ➔ 1/10`** |
 | **`Granite-350M-Gemini3`** `Q6_K` | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | ✅ **RLM** 🎯 | ❌ Fail | ❌ Fail | ❌ Fail | ❌ Fail | **`0 ➔ 1/10`** |
+
+---
+
+## 🏆 21. ATUALIZAÇÃO OFICIAL — ARENA WORLD-BEATER v4 / v4.2 (`28/11/2026`, `219 Modelos Unificados`)
+
+**Relatório dedicado:** [`RELATORIO_OMEGA_WORLD_BEATER_v4.md`](RELATORIO_OMEGA_WORLD_BEATER_v4.md) · **Prova Bruta:** [`proofs/proof_omega_world_beater_v4.json`](proofs/proof_omega_world_beater_v4.json) · **Painel:** [`index.html`](index.html) (`219 modelos`).
+
+Com o motor **Omega-RLM v4.2 (`--device none -ngl 0 --load-mode mmap -c 4096 --reasoning-budget 768` + diagnóstico anti-timeout DP/LRU)** e staging físico isolado em `C:\AetherMind_Staging_C`, o antigo recorde histórico (**`98 pts`**) foi superado com folga em CPU pura Xeon 10 núcleos (`Jitter_SO <= 0.6 ms`):
+
+| Posição / Modelo | Quant | Tam (GiB) | 13 Áreas | Opus Hard | Pontos | TG (t/s) | PP (t/s) | Status (`PROVADO`) |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| **#1 Mundial — `Qwen3.6-35B-A3B-Claude-4.7-Opus-APEX-MTP [Omega-v4.2]`** | `I-Mini` | 13.29 | `36→38/39` | **`5→7/10`** | **108** | **11.61** | **24.34** | **NOVO RECORDE ABSOLUTO** (`OPUS_04, 05` via RLM + `06..10` Base) |
+| **#2 Mundial — `Qwen3-30B-A3B-YOYO-V2-Claude-4.6-Opus [Omega-v4]`** | `i1-IQ3_M` | 12.58 | `37→37/39` | **`6→7/10`** | **107** | **7.87** | **10.79** | **SUPERA 98 PTS** (`OPUS_09` via RLM + `04..08, 10` Base) |
+| **#4 Mundial — `OpenAI-gpt-oss-20B-Claude-4.5-Opus-Heretic-i1`** | `i1-IQ4_XS` | 11.27 | `35→37/39` | `4→6/10` | **97** | **13.51** | **24.61** | **Mais rápido do Top 10 + único no `OPUS_03` (Dijkstra 2D)** |
+| **#5 Mundial — `gemma-4-26b-a4b-opus-4.7-distilled`** | `Q3_K_M` | 12.37 | `36→37/39` | `5→6/10` | **97** | **11.15** | **26.04** | `OPUS_04` via RLM + `05..09` Base |
+| **#7 Mundial — `gemma-4-26B-A4B-it-Claude-Opus-Distill-APEX`** | `I-Mini` | 12.09 | `37→37/39` | `6→6/10` | **97** | **9.48** | **23.36** | `6/10` Opus Zero-Shot (`04..09`), `2.1×` mais rápido que 12B |
+| **#9 Mundial — `Qwen3.6-35B-A3B-Claude-4.7-Opus-Reasoning-Distilled`** | `i1-IQ3_XS` | 13.49 | `37→37/39` | `6→6/10` | **97** | **7.94** | **20.09** | `6/10` Opus Zero-Shot (`04, 05, 07..10`) |
+| `GLM-4.7-Flash-Claude-Opus-4.5-High-Reasoning-Distill-v2` | `i1-IQ3_XS` | 11.50 | `30→34/39` | `1→1/10` | **44** | **6.52** | **16.50** | `OPUS_05` Baseline; timeouts nos demais |
+| *(Arena v3 — Rei 9B)* `OmniCoder-Qwen3.5-9B-Claude-4.6-Opus-v2` | `Q4_K_M` | 5.24 | `34→37/39` | `5→5/10` | **87** | **7.02** | **19.82** | Campeão absoluto 9B (`proof_omega_tier1_master_arena_v3.json`) |
+
+*(Nota: modelos `16.14–20.22 GiB` em CPU-only — `APEX-MTP I-Compact` `5.98 t/s`, `Qwen3.6-35B IQ4_XS` `17.44 GiB` e `Huihui Q4_K` `20.22 GiB` — foram filtrados por `< 6.0 t/s` ou pelo Governador Anti-Travamento acima de `~13.5 GiB` de RAM física livre; GPU RX 580 desativada após constatação de `1.796` eventos `LiveKernelEvent 141` no Windows).*
